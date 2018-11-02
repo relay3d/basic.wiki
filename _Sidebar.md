@@ -4,17 +4,14 @@
 * [区块链技术](https://github.com/relay3d/basic/wiki/relay3d-home#区块链技术)
 # [接力3D规则详解](https://github.com/relay3d/basic/wiki/relay3d-guide)
 * [游戏概述](https://github.com/relay3d/basic/wiki/relay3d-guide#游戏概述)
-## 游戏模式
-## 战队详情
-## 奖金分配
-## 空投奖励
-## 推荐奖励
-## 令牌分红
-## 计时奖励
-## 团队奖励
-## 邀请奖励
-## 名词解释
-
+* [游戏模式](https://github.com/relay3d/basic/wiki/relay3d-guide#游戏模式)
+* [战队详情](https://github.com/relay3d/basic/wiki/relay3d-guide#战队详情)
+* [奖金分配](https://github.com/relay3d/basic/wiki/relay3d-guide#奖金分配)
+* [空投激励](https://github.com/relay3d/basic/wiki/relay3d-guide#空投激励)
+* [推荐奖励](https://github.com/relay3d/basic/wiki/relay3d-guide#推荐奖励)
+* [令牌分红](https://github.com/relay3d/basic/wiki/relay3d-guide#令牌分红)
+* [团队奖励](https://github.com/relay3d/basic/wiki/relay3d-guide#团队奖励)
+* [邀请奖励](https://github.com/relay3d/basic/wiki/relay3d-guide#邀请奖励)
+* [名词解释](https://github.com/relay3d/basic/wiki/relay3d-guide#名词解释)
 # 游戏价值
-
 # 常见问题
