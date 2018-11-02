@@ -2,7 +2,7 @@
 ## 游戏简介
 ## 开始游戏
 ## 区块链技术
-# 接力3D规则详解
+# [接力3D规则详解](https://github.com/relay3d/basic/wiki/relay3d-guide)
 ## 游戏概述
 ## 游戏模式
 ## 战队详情
