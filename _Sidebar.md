@@ -14,4 +14,4 @@
 * [邀请奖励](https://github.com/relay3d/basic/wiki/relay3d-guide#邀请奖励)
 * [名词解释](https://github.com/relay3d/basic/wiki/relay3d-guide#名词解释)
 # [游戏价值](https://github.com/relay3d/basic/wiki/relay3d-family)
-# 常见问题
+# [常见问题](https://github.com/relay3d/basic/wiki/relay3d-company)
