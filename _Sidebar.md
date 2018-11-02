@@ -1,4 +1,4 @@
-# [接力3D快速入门指南](https://github.com/relay3d/basic/wiki/home)
+# [接力3D快速入门指南](https://github.com/relay3d/basic/wiki/relay3d-home)
 * [游戏简介](#游戏简介)
 * [开始游戏](#开始游戏)
 * [区块链技术](#区块链技术)
