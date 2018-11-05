@@ -1,10 +1,5 @@
-
 # 接力3D规则详解
 
-* [游戏简介](https://github.com/relay3d/basic/wiki/relay3d-home#游戏简介)
-* [开始游戏](https://github.com/relay3d/basic/wiki/relay3d-home#开始游戏)
-* [区块链技术](https://github.com/relay3d/basic/wiki/relay3d-home#区块链技术)
-# [接力3D规则详解](https://github.com/relay3d/basic/wiki/relay3d-guide)
 * [游戏概述](https://github.com/relay3d/basic/wiki/relay3d-guide#游戏概述)
 * [游戏模式](https://github.com/relay3d/basic/wiki/relay3d-guide#游戏模式)
 * [战队详情](https://github.com/relay3d/basic/wiki/relay3d-guide#战队详情)
@@ -15,8 +10,6 @@
 * [团队奖励](https://github.com/relay3d/basic/wiki/relay3d-guide#团队奖励)
 * [邀请奖励](https://github.com/relay3d/basic/wiki/relay3d-guide#邀请奖励)
 * [名词解释](https://github.com/relay3d/basic/wiki/relay3d-guide#名词解释)
-# [游戏价值](https://github.com/relay3d/basic/wiki/relay3d-value)
-# [常见问题](https://github.com/relay3d/basic/wiki/relay3d-question)
 
 ## 游戏概述
 在接力3D中，购买key和S3D的用户会得到分红，倒数结束时最后一位买到key的玩家赢得大奖，其余用户会根据游戏分配规则获得相应的奖励
