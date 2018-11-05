@@ -15,7 +15,7 @@
 目标：无门槛，高收益！只要你干，即可轻松奔向财富彼岸
 ## 开始游戏
 在游戏开始之前，你需要以下准备工作：
-* 通过访问接力3D的github网站（）以及好友分享的邀请链接下载接力3D app
+* 通过访问接力3D的github网站（https://github.com/relay3d/basic/wiki/RELAY-3D-%E5%AE%98%E6%96%B9%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91）以及好友分享的邀请链接下载接力3D app（http://atoken.okbile.com/downloadFund3d.html?app=relay3d&ch=0）
 * 注册完毕后，向您的ATOKEN钱包中充值一些ETH（充值仅支持ETH、S3D）
 * 进入购买页面，可购买钥匙(简称Key)
 * 进入分红页面，可购买令牌(简称S3D)
